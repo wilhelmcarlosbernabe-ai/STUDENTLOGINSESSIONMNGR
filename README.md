@@ -1,5 +1,7 @@
-Student Login & Session Manager
+STUDENT LOGIN AND SESSION MANAGER
+
 Project Description
+
 Student Login & Session Manager is a desktop application developed using C# and Windows Presentation Foundation (WPF).
 The application allows students to enter their name and student ID, select a program, and log in using a fictional demo account. It also includes basic input validation and a session welcome screen.
 Features
